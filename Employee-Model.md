@@ -11,7 +11,7 @@
             "first" : "",
             "relationship" : "spouse",
             "deceased" : true,
-            "_id" : "existing person id"
+            "_id" : "existing person id" // if the spouse is also an employee
         }, 
         {
             "first" : "",
