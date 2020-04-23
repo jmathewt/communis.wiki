@@ -46,7 +46,20 @@ Or should we go with separate employee and person objects with references
         ],
         "details" : {
             "barId" : 12
-        }
+        },
+        "ministries": [
+            {
+                "region_id": "id",
+                "ministry_type": "coordinator"
+            },
+            {
+                "region_id": "id",
+                "ministry_type": "helper"
+            },
+            {
+                "ministry_type": "film show coordinator"
+            },
+        ]
     },
     "testimony": "",
     "photos": [
