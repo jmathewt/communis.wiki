@@ -47,7 +47,12 @@ Or should we go with separate employee and person objects with references
         "details" : {
             "barId" : 12
         }
-    }
+    },
+    "testimony": "",
+    "photos": [
+        "blob",
+        "blob"
+    ]
 }
 
 // wife  - person
