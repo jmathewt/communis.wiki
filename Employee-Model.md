@@ -74,17 +74,18 @@ Or should we go with separate employee and person objects with references
                 "region_id": "id",
                 "ministry_id": "id",
                 "ministry_designation": "coordinator",
-                "enabled": false // we don't want to hit mongodb limit of 16MB but we also want to keep audit history
+                "enabled": true // we don't want to hit mongodb limit of 16MB but we also want to keep audit history
             },
             {
                 "region_id": "id",
                 "ministry_id": "id",
                 "ministry_designation": "helper",
-                "enabled": false
+                "enabled": true
             },
             {
                 "ministry_id": "id",
-                "ministry_designation": "film show coordinator"
+                "ministry_designation": "film show coordinator",
+                "enabled": false
             },
         ]
     },
