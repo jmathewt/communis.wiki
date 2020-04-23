@@ -1,28 +1,55 @@
 Two implementation methods
 Should we go with separate employee and person objects with references
 ```
-// region
+// events
 {
-    "_id": "id",
+    "_id": "",
+    "region_id": "",
+    "attendees": 200,
+    "ministry_id": "",
+    "ministers" [
+        "person_id", "person_id"
+    ],
+    "expense": "",
+    "funding": "",
+    "sponsors": [
+        {
+            "sponsor_id": "id",
+            "amount": ""
+        },
+        {
+            "sponsor_id": "id",
+            "amount": ""
+        }
+    ],
+    "event_address": "" // only used when they rent a place and do an event
+}
+
+// region - country, state, zone, district, area, village
+{
+    "_id": "id", // region id
     "name": "patna",
     "tier": "zone",
+    "address": "",
+    "ministries": ["ministriy_id", "ministry_id"], // Either this or the one below
     "ministries": [
         {
-            "_id": "id",
-            "name": "house church",
-            "families": 100,
-            "attendees": 200,
-            "address": ""
+            "_id": "id", // ministry id (TODO: CHECK IF THIS IS POSSIBLE)
+            "name": "fasting prayer"
         },
         {
             "_id": "id",
-            "name": "timothy discipleship program",
-            "attendees": 150,
-            "address": ""            
+            "name": "discipleship program",
         }
     ]
 }
 
+
+// ministries
+{
+    "_id": "id",
+    "name": "discipleship program",
+}    
 
 
 // pastor  - person and employee
