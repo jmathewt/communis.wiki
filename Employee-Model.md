@@ -32,6 +32,28 @@ Should we go with embedded person object in employee object
 
 Or should we go with separate employee and person objects with references
 ```
+// region
+{
+    "_id": "id",
+    "name": "patna",
+    "tier": "zone",
+    "ministries": [
+        {
+            "_id": "id",
+            "name": "house church",
+            "families": 100,
+            "attendees": 200
+        },
+        {
+            "_id": "id",
+            "name": "timothy discipleship program",
+            "attendees": 150
+        }
+    ]
+}
+
+
+
 // pastor  - person and employee
 {
     "_id": 1,
@@ -50,21 +72,26 @@ Or should we go with separate employee and person objects with references
         "ministries": [
             {
                 "region_id": "id",
-                "ministry_type": "coordinator"
+                "ministry_id": "id",
+                "ministry_designation": "coordinator",
+                "enabled": false // we don't want to hit mongodb limit of 16MB but we also want to keep audit history
             },
             {
                 "region_id": "id",
-                "ministry_type": "helper"
+                "ministry_id": "id",
+                "ministry_designation": "helper",
+                "enabled": false
             },
             {
-                "ministry_type": "film show coordinator"
+                "ministry_id": "id",
+                "ministry_designation": "film show coordinator"
             },
         ]
     },
     "testimony": "",
     "photos": [
-        "blob",
-        "blob"
+        "id",
+        "id"
     ]
 }
 
@@ -102,5 +129,13 @@ Or should we go with separate employee and person objects with references
             "relationship": "son"
         }
     ]
+}
+
+
+// photo - check if s3 can be an option
+{
+    "_id": "id"
+    "blob": "",
+    "s3Url": ""
 }
 ```
