@@ -1,3 +1,5 @@
+Two questions
+Should we go with embedded person object in employee object
 ```
 {
     "_id" : ObjectId("5ea10b2b999703239e75cb10"),
@@ -25,5 +27,67 @@
     "details" : {
         "barId" : 12
     }
+}
+```
+
+Or should we go with separate employee and person objects with references
+```
+// minister - employee
+{
+    "_id" : ObjectId("5ea10b2b999703239e75cb10"),
+    "salary" : "10000",
+    "person_id": "1",
+    "role" : [ 
+        "minister", 
+        "accountant"
+    ],
+    "details" : {
+        "barId" : 12
+    }
+}
+
+
+// pastor  - person
+{
+    "_id": 1,
+    "family_id": "id",
+    "first" : "",
+    "deceased" : true,
+}
+
+// wife  - person
+{
+    "_id": 2,
+    "family_id": "id",
+    "first" : "",
+    "deceased" : true
+}
+
+// son  - person
+{
+    "_id": 3,
+    "family_id": "id",
+    "first" : "",
+    "deceased" : true
+}
+
+
+// family
+{
+    "_id": "id",
+    "members": [
+        {
+            "id": "person_id",
+            "relationship": "husband"
+        },
+        {
+            "id": "person_id",
+            "relationship": "spouse"
+        },
+        {
+            "id": "person_id",
+            "relationship": "son"
+        }
+    ]
 }
 ```
