@@ -22,7 +22,7 @@ Should we go with separate employee and person objects with references
             "amount": ""
         }
     ],
-    "event_address": "" // only used when they rent a place and do an event
+    "event_address": "" // this information will help if they rent a place for the event or if the church address changed and the event happened in the old church address
 }
 
 // region - country, state, zone, district, area, village
