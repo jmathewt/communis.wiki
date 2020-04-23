@@ -32,27 +32,22 @@ Should we go with embedded person object in employee object
 
 Or should we go with separate employee and person objects with references
 ```
-// minister - employee
-{
-    "_id" : ObjectId("5ea10b2b999703239e75cb10"),
-    "salary" : "10000",
-    "person_id": "1",
-    "role" : [ 
-        "minister", 
-        "accountant"
-    ],
-    "details" : {
-        "barId" : 12
-    }
-}
-
-
-// pastor  - person
+// pastor  - person and employee
 {
     "_id": 1,
     "family_id": "id",
     "first" : "",
     "deceased" : true,
+    "employee": {
+        "salary" : "10000",
+        "role" : [ 
+            "minister", 
+            "accountant"
+        ],
+        "details" : {
+            "barId" : 12
+        }
+    }
 }
 
 // wife  - person
