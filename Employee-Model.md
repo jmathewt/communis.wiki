@@ -28,76 +28,76 @@ Should we go with separate employee and person objects with references
 // region - country, state, zone, district, area, village
 {
     "_id": "id", // region id
+    "program": "India Missions", // or HMI
     "name": "patna",
     "tier": "zone",
     "address": "",
-    "ministries": ["ministriy_id", "ministry_id"], // Either this or the one below
     "ministries": [
         {
             "_id": "id", // ministry id (TODO: CHECK IF THIS IS POSSIBLE)
-            "name": "fasting prayer"
-        },
-        {
-            "_id": "id",
-            "name": "discipleship program",
+            "type": "discipleship program",
+            "frequency": "",
+            "day": "",
+            "start": "",
+            "end": "",
+            "ministers": [
+                {
+                    "_id": "person_id",
+                    "designation": "area coordinator",
+                    "active": true // we don't want to hit mongodb limit of 16MB but we also want to keep audit history
+                    "from": "",
+                    "to": ""
+                },
+                {
+                    "_id": "person_id",
+                    "designation": "pastor",
+                    "active": true // we don't want to hit mongodb limit of 16MB but we also want to keep audit history
+                    "from": "",
+                    "to": ""
+                }
+            ]
         }
     ]
 }
 
 
-// ministries
+// ministry_type (ENUM)
 {
-    "_id": "id",
-    "name": "discipleship program",
-}    
+    "_id": "discipleship program",
+}  
 
 
-// pastor  - person and employee
+// employee_type
+{
+    "_id": "area coordinator"
+}
+
+
+// person
 {
     "_id": 1,
     "family_id": "id",
     "first" : "",
     "deceased" : true,
-    "employee": {
-        "salary" : "10000",
-        "role" : [ 
-            "minister", 
-            "accountant"
-        ],
-        "details" : {
-            "barId" : 12
-        },
-        "ministries": [
-            {
-                "region_id": "id",
-                "ministry_id": "id",
-                "ministry_designation": "coordinator",
-                "active": true // we don't want to hit mongodb limit of 16MB but we also want to keep audit history
-                "from": "",
-                "to: ""
-            },
-            {
-                "region_id": "id",
-                "ministry_id": "id",
-                "ministry_designation": "helper",
-                "active": true,
-                "from": "",
-                "to: ""
-            },
-            {
-                "ministry_id": "id",
-                "ministry_designation": "film show coordinator",
-                "active": false,
-                "from": "",
-                "to: ""
-            },
-        ]
-    },
     "testimony": "",
     "photos": [
         "id",
         "id"
     ]
+}
+
+// employee
+{
+    "_id": "",
+    "person_id": "",
+    "salary" : "10000",
+    "role" : [ 
+        "minister", 
+        "accountant"
+    ],
+    "details" : {
+        "barId" : 12
+    }
 }
 
 // wife  - person
