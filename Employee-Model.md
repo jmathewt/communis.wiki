@@ -1,7 +1,8 @@
 Two implementation methods
 Should we go with separate employee and person objects with references
+
+## Event Model
 ```
-// events
 {
     "_id": "",
     "region_id": "",
@@ -24,7 +25,10 @@ Should we go with separate employee and person objects with references
     ],
     "event_address": "" // this information will help if they rent a place for the event or if the church address changed and the event happened in the old church address
 }
+```
 
+## Ministry Model
+```
 // region - country, state, zone, district, area, village
 {
     "_id": "id", // region id
@@ -59,21 +63,27 @@ Should we go with separate employee and person objects with references
         }
     ]
 }
+```
 
+### Ministry Use Story
+* Person at Patna can be running a vbs, and have a church, and be coordinator at a discipleship program.
 
-// ministry_type (ENUM)
+## Ministry Type
+```
 {
     "_id": "discipleship program",
 }  
+```
 
-
-// employee_type
+## Employee Type
+```
 {
     "_id": "area coordinator"
 }
+```
 
-
-// person
+## Person Model
+```
 {
     "_id": 1,
     "family_id": "id",
@@ -85,8 +95,10 @@ Should we go with separate employee and person objects with references
         "id"
     ]
 }
+````
 
-// employee
+## Employee Model
+```
 {
     "_id": "",
     "person_id": "",
@@ -99,25 +111,30 @@ Should we go with separate employee and person objects with references
         "barId" : 12
     }
 }
+```
 
-// wife  - person
+## Person Model (Wife)
+```
 {
     "_id": 2,
     "family_id": "id",
     "first" : "",
     "deceased" : true
 }
+```
 
-// son  - person
+## Person Model (Son)
+```
 {
     "_id": 3,
     "family_id": "id",
     "first" : "",
     "deceased" : true
 }
+```
 
-
-// family
+## Family Model
+```
 {
     "_id": "id",
     "members": [
@@ -135,44 +152,14 @@ Should we go with separate employee and person objects with references
         }
     ]
 }
+```
 
-
-// photo - check if s3 can be an option
+## Photo Model
+```
 {
     "_id": "id"
     "blob": "",
-    "s3Url": ""
-}
-```
-
-Or should we go with embedded person object in employee object
-```
-{
-    "_id" : ObjectId("5ea10b2b999703239e75cb10"),
-    "salary" : "10000",
-    "role" : [ 
-        "minister", 
-        "accountant"
-    ],
-    "family" : [ 
-        {
-            "first" : "",
-            "relationship" : "spouse",
-            "deceased" : true,
-            "_id" : "existing person id" // if the spouse is also an employee
-        }, 
-        {
-            "first" : "",
-            "relationship" : "son"
-        }
-    ],
-    "person" : {
-        "first" : "",
-        "maritialStatus" : "married"
-    },
-    "details" : {
-        "barId" : 12
-    }
+    "s3Url": "" // check if s3 can be an option
 }
 ```
 
