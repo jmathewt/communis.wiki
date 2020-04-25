@@ -178,4 +178,4 @@ Or should we go with embedded person object in employee object
 
 
 # Outstanding questoins
-* Wouldn't it be more performant when an employee detail is within the person document.
+* [ ] Wouldn't it be more performant when an employee detail is within the person document.
