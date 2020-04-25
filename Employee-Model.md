@@ -27,9 +27,8 @@ Should we go with separate employee and person objects with references
 }
 ```
 
-## Ministry Model
+## Ministry Model - region - country, state, zone, district, area, village
 ```
-// region - country, state, zone, district, area, village
 {
     "_id": "id", // region id
     "program": "India Missions", // or HMI
