@@ -163,5 +163,6 @@ Should we go with separate employee and person objects with references
 ```
 
 
-# Outstanding questoins
+# Outstanding questions
 * [ ] Wouldn't it be more performant when an employee detail is within the person document.
+* [ ] Address? Different collection? Required in Region, for sure. What about for person and family?
