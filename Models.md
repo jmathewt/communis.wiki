@@ -27,7 +27,7 @@ Should we go with separate employee and person objects with references
 }
 ```
 
-## Ministry Model (region, country, state, zone, district, area, village)
+## Region Model (region, country, state, zone, district, area, village)
 ```
 {
     "_id": "id", // region id
