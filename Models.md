@@ -46,6 +46,8 @@ Should we go with separate employee and person objects with references
     "program": "India Missions", // or HMI
     "name": "patna",
     "tier": "zone",
+    "parent_id": "region_id",
+    "children": ["region_id", "region_id"],
     "address_id": "",
     "ministries": [
         {
