@@ -1,7 +1,14 @@
 Two implementation methods
 Should we go with separate employee and person objects with references
 
+
+
+
 ## Event Model
+
+### Important Considerations
+* The event model CAN store future events too. For example, a user might want to search the address of a VBS event that is going to happen two months from now. If we don't have a event records with future date, the user may get last years VBS record with (potentially) old address.
+
 ```
 {
     "_id": "",
