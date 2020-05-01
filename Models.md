@@ -8,6 +8,7 @@ Should we go with separate employee and person objects with references
 
 ### Important Considerations
 * The event model CAN store future events too. For example, a user might want to search the address of a VBS event that is going to happen two months from now. If we don't have a event records with future date, the user may get last years VBS record with (potentially) old address.
+* A new entry should be made for each event (if three day VBS event then three entries)
 
 ```
 {
@@ -20,6 +21,10 @@ Should we go with separate employee and person objects with references
     ],
     "expense": "",
     "funding": "",
+    "from": "",
+    "to": "",
+    "start": "",
+    "end": "",
     "sponsors": [
         {
             "sponsor_id": "id",
