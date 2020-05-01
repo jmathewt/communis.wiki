@@ -46,7 +46,7 @@ Should we go with separate employee and person objects with references
     "program": "India Missions", // or HMI
     "name": "patna",
     "tier": "zone",
-    "address": "",
+    "address_id": "",
     "ministries": [
         {
             "_id": "id", // ministry id (TODO: CHECK IF THIS IS POSSIBLE)
@@ -83,6 +83,7 @@ Should we go with separate employee and person objects with references
 ```
 {
     "_id": "discipleship program",
+    "category": "Medical/Outreach",
 }  
 ```
 
@@ -101,6 +102,7 @@ Should we go with separate employee and person objects with references
     "first" : "",
     "deceased" : true,
     "testimony": "",
+    "address_id": "",
     "photos": [
         "id",
         "id"
